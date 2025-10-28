@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (60%) - Deep Ocean Blue -->
+    <color name="primary_dark_blue">#1B4965</color>
+    <color name="primary_blue">#1E5A78</color>
+    <color name="primary_light_blue">#2A6B8A</color>
+
+    <!-- Secondary Colors (30%) - Aqua Blue -->
+    <color name="secondary_aqua">#62B6CB</color>
+    <color name="secondary_light_aqua">#85C7DB</color>
+    <color name="secondary_pale_aqua">#A8D5E5</color>
+
+    <!-- Accent Colors (10%) - Coral Orange -->
+    <color name="accent_coral">#FF6B35</color>
+    <color name="accent_light_coral">#FF8559</color>
+    <color name="accent_pale_coral">#FFA07A</color>
+
+    <!-- Supporting Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#CCCCCC</color>
+    <color name="gray_dark">#666666</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_yellow">#FFC107</color>
+    <color name="error_red">#F44336</color>
+</resources>
